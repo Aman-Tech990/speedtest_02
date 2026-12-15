@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.cards {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 2rem;
+}
+
+.card {
+    width: calc(25% - 25px);
+    background-color: antiquewhite;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.card-content {
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.card .img {
+    height: 160px;
+}
+
+.card-1 .img {
+    background-color: red;
+
+}
+
+.card-2 .img {
+    background-color: green;
+
+}
+
+.card-3 .img {
+    background-color: blue;
+
+}
+
+.card-4 .img {
+    background-color: yellow;
+
+}
+
+.card-5 .img {
+    background-color: aqua;
+
+}
+
+.card-6 .img {
+    background-color: aquamarine;
+
+}
+
+.card-7 .img {
+    background-color: lightblue;
+
+}
+
+.card-8 .img {
+    background-color: lightseagreen;
+
+}
+
+button {
+    padding: 10px 12px;
+    border: none;
+    background-color: black;
+    border-radius: 10px;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.95);
+}
