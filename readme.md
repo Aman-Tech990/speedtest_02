@@ -7,7 +7,7 @@ How to run the code?<br>
 
 These are simply tasks designated in the Module-A, below is the deployed or remote URL the main Index Page followeed by Link for each individual Task: <br>
 
-MAIN INDEX PAGE: 
+MAIN INDEX PAGE: https://entryspeedv2.vercel.app/
 <br>
 
 Task A1: https://cardlayout-delta.vercel.app/ <br>
