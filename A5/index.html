@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Grid and Selectors</title>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="left">
+            <div class="img"></div>
+            <div class="thumbnail-div">
+                <div class="thumbnail thumbnail-1"></div>
+                <div class="thumbnail thumbnail-2"></div>
+                <div class="thumbnail thumbnail-3"></div>
+                <div class="thumbnail thumbnail-4"></div>
+                <div class="thumbnail thumbnail-5"></div>
+            </div>
+        </div>
+
+        <div class="right">
+            <h2>Modern Product Layout</h2>
+            <h4>CSS Grid + CSS-only Tabs</h4>
+            <h5>This example demonstrates a responsive two-column content layout using CSS Grid. The right panel
+                includes fully functional CSS-only tabs created using hidden radio inputs and the :checked selector
+                without JavaScript.</h5>
+
+            <div class="label-div">
+                <label for="overview">Overview</label>
+                <label for="details">Details</label>
+                <label for="reviews">Reviews</label>
+            </div>
+
+            <input id="overview" type="radio" name="tab">
+            <div class="overview-div info">This is overview div</div>
+            <input id="details" type="radio" name="tab">
+            <div class="details-div info">This is details div</div>
+            <input id="reviews" type="radio" name="tab">
+            <div class="reviews-div info">The Reviews tab can contain customer feedback, comments, ratings,
+                or any
+                other
+                related content section.</div>
+
+            <div class="btn-div">
+                <button class="primary">Primary Action</button>
+                <button class="secondary">Secondary Action</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
